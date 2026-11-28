@@ -3,7 +3,7 @@
 > npm package — [addlicense](https://github.com/GregoireF/addlicense) CLI for Node.js projects and CI.
 
 [![CI](https://github.com/GregoireF/addlicense-npm/actions/workflows/ci.yml/badge.svg)](https://github.com/GregoireF/addlicense-npm/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fnpm.pkg.github.com%2F%40gregoiref%2Faddlicense&query=%24.version&label=version&color=orange)](https://github.com/GregoireF/addlicense-npm/packages)
+[![npm version](https://img.shields.io/github/package-json/v/GregoireF/addlicense-npm?label=version&color=orange)](https://github.com/GregoireF/addlicense-npm/packages)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/GregoireF/addlicense-npm/badge)](https://securityscorecards.dev/viewer/?uri=github.com/GregoireF/addlicense-npm)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
